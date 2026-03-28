@@ -1,0 +1,349 @@
+/* Testimonials Section Styles - Printed Excerpts */
+
+.testimonials {
+  background: linear-gradient(180deg, var(--color-cream) 0%, var(--color-parchment) 50%, var(--color-ivory) 100%);
+  position: relative;
+  overflow: hidden;
+}
+
+.testimonials-topography {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.testimonials-mark {
+  position: absolute;
+  font-size: 4rem;
+  color: rgba(201, 149, 106, 0.05);
+  bottom: 120px;
+  right: 60px;
+}
+
+.testimonials-container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Header */
+.testimonials-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.section-label {
+  font-family: var(--font-serif);
+  font-size: 0.9rem;
+  font-weight: var(--font-weight-medium);
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  color: var(--color-sepia);
+  opacity: 0.8;
+  display: block;
+  margin-bottom: var(--space-md);
+}
+
+.section-title {
+  font-family: var(--font-serif-display);
+  font-size: clamp(2.5rem, 6vw, 3.5rem);
+  line-height: var(--line-height-tight);
+  color: var(--color-ink);
+  font-weight: 700;
+  margin-bottom: var(--space-2xl);
+}
+
+.testimonials-intro {
+  font-size: 1.1rem;
+  color: var(--color-ink);
+  line-height: 1.8;
+  max-width: 700px;
+  text-align: center;
+  margin: 0 auto;
+  opacity: 0.85;
+}
+
+/* Testimonials Grid */
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 2rem;
+  margin: 3rem 0 4rem;
+}
+
+/* Testimonial Excerpt Card */
+.testimonial-excerpt {
+  position: relative;
+  display: flex;
+  align-items: flex-start;
+  gap: 1.5rem;
+}
+
+.margin-note-left {
+  position: absolute;
+  left: -100px;
+  top: 2rem;
+  width: 80px;
+  font-size: 0.8rem;
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-sepia);
+  text-align: center;
+  opacity: 0.6;
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  transform: rotate(180deg);
+}
+
+/* Excerpt Paper */
+.excerpt-paper {
+  flex: 1;
+  position: relative;
+  background: linear-gradient(135deg, rgba(245, 237, 227, 0.95) 0%, rgba(255, 248, 240, 0.98) 100%);
+  border: 1.5px solid rgba(201, 149, 106, 0.2);
+  border-radius: var(--radius-lg);
+  padding: 2.5rem;
+  box-shadow: 0 8px 32px rgba(201, 149, 106, 0.1);
+  overflow: hidden;
+  transition: all var(--timing-normal) var(--ease-smooth);
+}
+
+.excerpt-paper::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: 
+    radial-gradient(circle at 20% 20%, rgba(255, 255, 255, 0.6) 0%, transparent 50%),
+    linear-gradient(135deg, rgba(255, 255, 255, 0.2) 0%, transparent 100%);
+  pointer-events: none;
+}
+
+.testimonial-excerpt:hover .excerpt-paper {
+  transform: translateY(-10px);
+  box-shadow: 0 16px 48px rgba(201, 149, 106, 0.15);
+  border-color: var(--color-sepia);
+}
+
+/* Page Indicator */
+.page-indicator {
+  position: absolute;
+  top: 1rem;
+  right: 1.5rem;
+  font-size: 0.8rem;
+  color: var(--color-sepia);
+  opacity: 0.4;
+  z-index: 3;
+}
+
+.page-icon {
+  display: block;
+  font-size: 1rem;
+}
+
+/* Quote Mark */
+.quote-mark {
+  font-family: var(--font-serif-display);
+  font-size: 4rem;
+  font-weight: 700;
+  color: var(--color-sepia);
+  opacity: 0.15;
+  line-height: 1;
+  margin-bottom: -1.5rem;
+  margin-left: -0.5rem;
+  position: relative;
+  z-index: 1;
+}
+
+/* Testimonial Quote */
+.testimonial-quote {
+  position: relative;
+  z-index: 2;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--color-ink);
+  margin: 0 0 1.5rem;
+  opacity: 0.9;
+  font-style: italic;
+  padding-left: 1rem;
+  border-left: 3px solid rgba(201, 149, 106, 0.3);
+}
+
+/* Author Info Footer */
+.testimonial-footer {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  margin-top: auto;
+  padding-top: 1.5rem;
+  border-top: 1px solid rgba(201, 149, 106, 0.2);
+}
+
+.author-info {
+  flex: 1;
+}
+
+.author-name {
+  font-family: var(--font-serif);
+  font-size: 0.95rem;
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-ink);
+  margin: 0 0 0.25rem;
+}
+
+.author-title {
+  font-size: 0.8rem;
+  color: var(--color-sepia);
+  opacity: 0.7;
+  margin: 0;
+  font-style: italic;
+}
+
+.footer-accent {
+  font-size: 0.8rem;
+  color: var(--color-sepia);
+  opacity: 0.4;
+}
+
+/* Corner Marks */
+.excerpt-corner {
+  position: absolute;
+  font-size: 0.8rem;
+  color: var(--color-sepia);
+  opacity: 0.2;
+  z-index: 3;
+}
+
+.excerpt-corner.top-left {
+  top: 0.8rem;
+  left: 0.8rem;
+}
+
+.excerpt-corner.top-right {
+  top: 0.8rem;
+  right: 0.8rem;
+}
+
+/* Highlight Bar for Featured Testimonials */
+.highlight-bar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 4px;
+  background: linear-gradient(180deg, var(--color-sepia), var(--color-copper), var(--color-sepia));
+  opacity: 0.6;
+  border-radius: 2px;
+}
+
+.testimonial-excerpt.highlighted .excerpt-paper {
+  border-color: var(--color-sepia);
+  box-shadow: 0 8px 32px rgba(201, 149, 106, 0.15), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+/* Testimonials Closing */
+.testimonials-closing {
+  text-align: center;
+  padding: 3rem 2rem;
+  border-top: 3px double rgba(201, 149, 106, 0.3);
+  border-bottom: 3px double rgba(201, 149, 106, 0.3);
+}
+
+.testimonials-closing p {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: var(--font-weight-medium);
+  color: var(--color-ink);
+  margin: 0 0 1rem;
+}
+
+.closing-accent {
+  font-size: 1.5rem;
+  color: var(--color-sepia);
+  opacity: 0.5;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: var(--space-lg);
+  }
+
+  .margin-note-left {
+    position: static;
+    writing-mode: horizontal-tb;
+    transform: none;
+    margin-bottom: 0.5rem;
+    width: auto;
+  }
+
+  .testimonial-excerpt {
+    flex-direction: column;
+  }
+}
+
+@media (max-width: 768px) {
+  .excerpt-paper {
+    padding: 2rem 1.5rem;
+  }
+
+  .quote-mark {
+    font-size: 3rem;
+    margin-bottom: -1rem;
+  }
+
+  .testimonial-quote {
+    font-size: 0.95rem;
+    line-height: 1.7;
+  }
+
+  .section-title {
+    font-size: 2rem;
+  }
+
+  .margin-note-left {
+    font-size: 0.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .testimonial-excerpt {
+    gap: var(--space-md);
+  }
+
+  .excerpt-paper {
+    padding: 1.5rem 1.25rem;
+  }
+
+  .quote-mark {
+    font-size: 2.5rem;
+    margin-bottom: -0.75rem;
+  }
+
+  .testimonial-quote {
+    font-size: 0.9rem;
+    padding-left: 0.75rem;
+    margin-bottom: 1rem;
+  }
+
+  .author-name {
+    font-size: 0.9rem;
+  }
+
+  .author-title {
+    font-size: 0.75rem;
+  }
+
+  .testimonials-closing {
+    padding: 2rem 1.5rem;
+  }
+
+  .testimonials-closing p {
+    font-size: 1rem;
+  }
+}
